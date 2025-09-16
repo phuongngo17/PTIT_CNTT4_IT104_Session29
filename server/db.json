@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Minh thư"
+    },
+    {
+      "id": 2,
+      "name": "Hồng Vân"
+    }
+  ],
+  "todos": [],
+  "products": [
+    {
+      "id": 1,
+      "name": "iphone 15"
+    },
+    {
+      "id": 2,
+      "name": "iphone 17"
+    },
+    {
+      "name": "iphone",
+      "id": 3
+    }
+  ]
+}
